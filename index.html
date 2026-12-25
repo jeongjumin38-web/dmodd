@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>득모단단 | 탈모·대사·성기능 정보 인덱스</title>
+  <meta name="description" content="득모단단 클리니컬 다크 허브. 핀페시아·에프페시아·두타스테리드, 리벨서스, 실데나필·타다라필 규격과 점검 절차를 정리했습니다." />
+  <link rel="canonical" href="https://dmodd.nakh8201.workers.dev/" />
+  <link rel="alternate" type="application/rss+xml" title="득모단단 RSS" href="https://dmodd.nakh8201.workers.dev/rss.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="득모단단 | 탈모·대사·성기능 정보 인덱스" />
+  <meta property="og:description" content="득모단단 클리니컬 다크 허브. 핀페시아·에프페시아·두타스테리드, 리벨서스, 실데나필·타다라필 규격과 점검 절차를 정리했습니다." />
+  <meta property="og:url" content="https://dmodd.nakh8201.workers.dev/" />
+  <style>
+    :root {
+      --bg: #111418;
+      --surface: #171c22;
+      --surface-2: #1e252e;
+      --text: #eef1f5;
+      --muted: #9aa6b5;
+      --line: #28303b;
+      --gold: #d4a259;
+      --gold-soft: rgba(212, 162, 89, 0.14);
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(17, 20, 24, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 66px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.12rem; color: var(--gold); }
+    .brand-mark { width: 10px; height: 10px; border-radius: 2px; background: var(--gold); transform: rotate(45deg); }
+    nav { display: flex; gap: 18px; font-size: 0.94rem; color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--gold); font-weight: 700; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-gold { background: var(--gold); color: #111418; }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--line); }
+    .mobile-quick-nav { display: none; }
+    .hero { padding: 30px 0 16px; }
+    .panel {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 28px;
+    }
+    .eyebrow {
+      display: inline-block; padding: 4px 10px; border-radius: 6px;
+      background: var(--gold-soft); color: var(--gold); font-size: 0.8rem; font-weight: 700; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.24; letter-spacing: -0.02em; }
+    .lead { margin: 0 0 18px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0; }
+    .kpi { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+    .kpi strong { display: block; color: var(--gold); font-size: 1.05rem; }
+    .kpi span { color: var(--muted); font-size: 0.86rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 18px 0 22px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.06rem; color: var(--gold); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 12px; }
+    .chip {
+      padding: 7px 13px; border-radius: 8px; border: 1px solid var(--line);
+      background: var(--surface-2); color: var(--muted); font-size: 0.86rem; font-weight: 700; cursor: pointer;
+    }
+    .chip.active { background: var(--gold); color: #111418; border-color: var(--gold); }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.92rem; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+    th { background: var(--surface-2); color: var(--gold); font-weight: 700; }
+    .step-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 18px 0; }
+    .step { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+    .step-num { display: inline-block; font-size: 0.78rem; font-weight: 800; color: var(--gold); margin-bottom: 8px; }
+    .progress-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 16px; }
+    .bar-bg { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+    .bar-fill { height: 100%; width: 0%; background: var(--gold); transition: width 0.2s ease; }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.93rem; color: var(--muted); cursor: pointer; }
+    details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 15px 18px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; color: var(--gold); }
+    details p { margin: 8px 0 0; color: var(--muted); font-size: 0.93rem; }
+    footer { margin-top: 40px; padding: 28px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+    .f-links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; }
+    @media (max-width: 900px) {
+      .kpi-grid, .step-grid, .grid-3 { grid-template-columns: 1fr; }
+      nav { display: none; }
+      .mobile-quick-nav {
+        display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px;
+        background: var(--bg); border-top: 1px solid var(--line); scrollbar-width: none;
+      }
+      .mobile-quick-nav::-webkit-scrollbar { display: none; }
+      .mobile-quick-nav a {
+        flex: 0 0 auto; padding: 6px 12px; border-radius: 8px;
+        font-size: 0.84rem; font-weight: 700; color: var(--muted); background: var(--surface); border: 1px solid var(--line); white-space: nowrap;
+      }
+      .mobile-quick-nav a.active { background: var(--gold); color: #111418; border-color: var(--gold); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="/index.html"><span class="brand-mark" aria-hidden="true"></span><span>득모단단</span></a>
+      <nav><a href="/index.html" class="active">홈</a> <a href="/catalog.html">라인업 비교</a> <a href="/guide.html">이용 프로토콜</a> <a href="/faq.html">Q&A 아카이브</a></nav>
+      <a class="btn btn-gold" href="https://dmodd.com" target="_blank" rel="noopener noreferrer">득모단단 이동</a>
+    </div>
+    <div class="mobile-quick-nav" aria-label="메뉴"><a href="/index.html" class="active">홈</a> <a href="/catalog.html">라인업 비교</a> <a href="/guide.html">이용 프로토콜</a> <a href="/faq.html">Q&A 아카이브</a></div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="panel">
+        <span class="eyebrow">득모단단 · 클리니컬 다크 인덱스</span>
+        <h1>탈모·대사·성기능 규격을<br />빠르게 대조하는 득모단단 허브</h1>
+        <p class="lead">핀페시아·에프페시아·두타스테리드, 리벨서스, 실데나필·타다라필 핵심 항목을 정리했습니다.</p>
+        <div class="kpi-grid">
+          <div class="kpi"><strong>탈모 3종</strong><span>핀페시아 · 에프페시아 · 두타스테리드</span></div>
+          <div class="kpi"><strong>대사 1종</strong><span>리벨서스 3 · 7 · 14mg</span></div>
+          <div class="kpi"><strong>성기능 2종</strong><span>실데나필 · 타다라필</span></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="https://dmodd.com" target="_blank" rel="noopener noreferrer">득모단단 바로가기</a>
+          <a class="btn btn-outline" href="/catalog.html">라인업 비교표</a>
+          <a class="btn btn-outline" href="/guide.html">이용 프로토콜</a>
+        </div>
+      </div>
+    </section>
+    <div class="grid-3">
+      <div class="card"><h3>탈모 라인</h3><p>1mg 계열과 두타스테리드 규격·패키지 구성을 비교합니다.</p></div>
+      <div class="card"><h3>대사 라인</h3><p>공복 복용 원칙과 단계별 용량 전환 기준을 점검합니다.</p></div>
+      <div class="card"><h3>성기능 라인</h3><p>지속 시간 차이와 병용 금기 약물을 사전에 확인합니다.</p></div>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="f-links">
+        <a href="/index.html">홈</a>
+        <a href="/catalog.html">라인업 비교</a>
+        <a href="/guide.html">이용 프로토콜</a>
+        <a href="/faq.html">Q&A 아카이브</a>
+        <a href="https://dmodd.com" target="_blank" rel="noopener noreferrer">득모단단</a>
+      </div>
+      <p>본 페이지는 <strong>득모단단</strong> 안내 허브이며, 실제 주문·정책·재고는 목적지 기준을 따릅니다.</p>
+      <p>© 2026 득모단단</p>
+    </div>
+  </footer>
+</body>
+</html>
